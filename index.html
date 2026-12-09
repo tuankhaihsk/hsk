@@ -9,8 +9,18 @@ main{max-width:1120px;margin:36px auto;padding:0 22px}header,.sources,section{ba
 .controls{position:sticky;top:0;background:#fff;z-index:3;padding:16px 20px;border:1px solid #dce4e7;border-radius:10px;box-shadow:0 4px 14px #20313d0d;margin-bottom:15px}
 input[type=search],select,button{font:inherit;padding:9px 12px;border:1px solid #aabcc3;border-radius:5px;background:white;color:inherit}input[type=search]{width:53%;min-width:210px}label{display:inline-block;margin:8px 14px 0 0;font-size:14px}#count{display:inline-block;margin-left:12px;color:#006567;font-weight:bold}
 .tablewrap{overflow:auto;background:white;border:1px solid #dce4e7;border-radius:8px}#vocab{border-collapse:collapse;width:100%}#vocab th{background:#20313d;color:white;text-align:left;padding:12px}#vocab td{padding:10px 12px;border-bottom:1px solid #dce4e7;vertical-align:middle}#vocab tr:nth-child(even){background:#f4f7f7}.han{font-size:22px;white-space:nowrap}.py{min-width:140px}.vi{min-width:220px}.source,.no,.lv{color:#60737e;font-size:14px}.hidden{display:none}body.hide-vi td.vi{color:transparent;user-select:none}body.hide-py td.py{color:transparent;user-select:none}body.hide-vi td.vi:hover,body.hide-py td.py:hover{color:#20313d;user-select:auto}.sources li{margin-bottom:12px}.note{border-left:3px solid #006567;padding-left:15px}
-@media(max-width:650px){main{margin:15px auto;padding:0 10px}header,section,.sources{padding:20px}h1{font-size:26px}input[type=search]{width:100%;margin-bottom:8px}.controls{position:static}#vocab td{padding:8px}#vocab th{padding:10px 8px}.source{display:none}}
+@media(max-width:650px){main{margin:15px auto;padding:0 10px}header,section,.sources{padding:20px}h1{font-size:26px}input[type=search]{width:100%;margin-bottom:8px}.controls{position:sticky;top:0}#vocab td{padding:8px}#vocab th{padding:10px 8px}.source{display:none}}
 @media print{body{background:white;font-size:10pt}main{max-width:none;margin:0;padding:0}header,.sources,section{border:none;padding:0;border-radius:0}.controls{display:none}.tablewrap{overflow:visible;border:none}#vocab{font-size:9pt}#vocab th{background:#eee;color:black}#vocab td{padding:5px}.han{font-size:13pt}tr{break-inside:avoid}thead{display:table-header-group}.sources{page-break-after:always}body.hide-vi td.vi,body.hide-py td.py{color:inherit}}
+
+@media screen {
+  .controls{z-index:4}
+  .pinned-heading{position:fixed;z-index:3;overflow:hidden;pointer-events:none;background:#20313d;color:white;border-radius:0 0 6px 6px;box-shadow:0 2px 4px #20313d22}
+  .pinned-heading[hidden]{display:none}
+  .pinned-heading table{border-collapse:collapse;table-layout:fixed;margin:0;max-width:none}
+  .pinned-heading th{background:#20313d;color:white;text-align:left;padding:12px;box-sizing:border-box}
+}
+@media screen and (max-width:650px){.pinned-heading th{padding:10px 8px}}
+@media print{.pinned-heading{display:none!important}}
 </style></head><body><main>
 <header><div class="eyebrow">HSK 3.0 / CẤP 1–3</div><h1>1.000 từ vựng có nguồn đối chiếu</h1>
 <p>Chữ Hán, pinyin và nghĩa tiếng Việt theo danh mục của <strong>HSK 考试大纲, phát hành 11/2025</strong>. Đối chiếu nguồn ngày 09/12/2026.</p>
@@ -23,7 +33,7 @@ input[type=search],select,button{font:inherit;padding:9px 12px;border:1px solid 
 <li><a href="https://www.fltrp.com/en/hsk/" target="_blank" rel="noopener">FLTRP: HSK 3.0 Official Textbook Series</a>. Danh mục New HSK Course 1, 2, 3 và hệ thống sách đi kèm.</li>
 <li><a href="https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf" target="_blank" rel="noopener">Bộ Giáo dục Trung Quốc: tiêu chuẩn GF0025-2021</a>. Bộ tiêu chuẩn này có 500 / 1.272 / 2.245 từ lũy kế cho cấp 1 / 2 / 3; khác danh mục đề cương kỳ thi 11/2025 đang dùng trong bảng.</li></ol>
 <p><strong>Cách đọc:</strong> “Tr. gốc” là số trang in; cộng 3 để ra trang PDF. ¹ và ² là ký hiệu phân biệt mục trong nguồn, không đọc thành tiếng. Giữ riêng các mục khác cách đọc, nghĩa hoặc từ loại như 还 hái / huán, 过 guò / guo, 只 zhī / zhǐ. Pinyin giữ cách ghi của nguồn.</p></div>
-<div class="controls"><input id="search" type="search" placeholder="Tìm chữ Hán, pinyin hoặc nghĩa tiếng Việt" aria-label="Tìm từ"><select id="level" aria-label="Chọn cấp"><option value="all">Tất cả cấp</option><option value="1">HSK 1: 300 từ</option><option value="2">HSK 2: 200 từ mới</option><option value="3">HSK 3: 500 từ mới</option><option value="12">Đến HSK 2: 500 từ</option></select><span id="count">1.000 mục</span><br><label><input type="checkbox" id="hidevi"> Ẩn nghĩa tiếng Việt</label><label><input type="checkbox" id="hidepy"> Ẩn pinyin</label><small>Di chuột vào ô đã ẩn để xem đáp án. Có thể mở tệp này khi không có mạng.</small></div>
+<div class="controls"><input id="search" type="search" placeholder="Tìm chữ Hán, pinyin hoặc nghĩa tiếng Việt" aria-label="Tìm từ"><select id="level" aria-label="Chọn cấp"><option value="all">Tất cả cấp</option><option value="1">HSK 1: 300 từ</option><option value="2">HSK 2: 200 từ mới</option><option value="3">HSK 3: 500 từ mới</option><option value="12">Đến HSK 2: 500 từ</option></select><span id="count">1.000 mục</span><br><label><input type="checkbox" id="hidevi"> Ẩn nghĩa tiếng Việt</label><label><input type="checkbox" id="hidepy"> Ẩn pinyin</label><small>Di chuột vào ô đã ẩn để xem đáp án.</small></div>
 <div class="tablewrap"><table id="vocab"><thead><tr><th>STT</th><th>Cấp</th><th>Chữ Hán</th><th>Pinyin</th><th>Nghĩa tiếng Việt</th><th>Tr. gốc</th></tr></thead><tbody><tr data-lv="1"><td class="no">1</td><td class="lv">1</td><td class="han">爱</td><td class="py">ài</td><td class="vi">yêu; thích</td><td class="source">77</td></tr>
 <tr data-lv="1"><td class="no">2</td><td class="lv">1</td><td class="han">八</td><td class="py">bā</td><td class="vi">tám</td><td class="source">77</td></tr>
 <tr data-lv="1"><td class="no">3</td><td class="lv">1</td><td class="han">爸爸</td><td class="py">bàba</td><td class="vi">bố; ba</td><td class="source">77</td></tr>
@@ -1031,4 +1041,57 @@ const rows=Array.from(document.querySelectorAll('#vocab tbody tr'));for(const r 
 function filter(){const q=norm(document.getElementById('search').value),lv=document.getElementById('level').value;let n=0;for(const r of rows){const show=(lv==='all'||r.dataset.lv===lv||(lv==='12'&&Number(r.dataset.lv)<=2))&&r.dataset.search.includes(q);r.classList.toggle('hidden',!show);if(show)n++;}document.getElementById('count').textContent=n.toLocaleString('vi-VN')+' mục';}
 document.getElementById('search').addEventListener('input',filter);document.getElementById('level').addEventListener('change',filter);
 document.getElementById('hidevi').addEventListener('change',e=>document.body.classList.toggle('hide-vi',e.target.checked));document.getElementById('hidepy').addEventListener('change',e=>document.body.classList.toggle('hide-py',e.target.checked));
+
+const controls = document.querySelector('.controls');
+const tablewrap = document.querySelector('.tablewrap');
+const vocab = document.getElementById('vocab');
+const originalHead = vocab.tHead;
+const pinned = document.createElement('div');
+pinned.className = 'pinned-heading';
+pinned.setAttribute('aria-hidden', 'true');
+pinned.hidden = true;
+const pinnedTable = document.createElement('table');
+const cols = document.createElement('colgroup');
+const headCells = Array.from(originalHead.rows[0].cells);
+for (const cell of headCells) cols.appendChild(document.createElement('col'));
+pinnedTable.append(cols, originalHead.cloneNode(true));
+pinned.appendChild(pinnedTable);
+document.body.appendChild(pinned);
+
+function updatePinnedHeading() {
+    const panel = controls.getBoundingClientRect();
+    const wrap = tablewrap.getBoundingClientRect();
+    const head = originalHead.getBoundingClientRect();
+    const top = panel.bottom;
+    const visible = top > 0 && head.top <= top && wrap.bottom > top + head.height;
+    pinned.hidden = !visible;
+    if (!visible) return;
+    pinned.style.top = top + 'px';
+    pinned.style.left = (wrap.left + tablewrap.clientLeft) + 'px';
+    pinned.style.width = tablewrap.clientWidth + 'px';
+    pinned.style.height = head.height + 'px';
+    pinnedTable.style.width = vocab.getBoundingClientRect().width + 'px';
+    pinnedTable.style.transform = `translateX(${-tablewrap.scrollLeft}px)`;
+    headCells.forEach((cell, i) => {
+        cols.children[i].style.width = cell.getBoundingClientRect().width + 'px';
+    });
+}
+let headingFrame = 0;
+function schedulePinnedHeading() {
+    if (headingFrame) return;
+    headingFrame = requestAnimationFrame(() => {
+        headingFrame = 0;
+        updatePinnedHeading();
+    });
+}
+window.addEventListener('scroll', schedulePinnedHeading, {passive:true});
+window.addEventListener('resize', schedulePinnedHeading);
+tablewrap.addEventListener('scroll', schedulePinnedHeading, {passive:true});
+controls.addEventListener('input', schedulePinnedHeading);
+controls.addEventListener('change', schedulePinnedHeading);
+if (typeof ResizeObserver !== 'undefined') {
+    const headingObserver = new ResizeObserver(schedulePinnedHeading);
+    [controls, tablewrap, originalHead, ...headCells].forEach(el => headingObserver.observe(el));
+}
+schedulePinnedHeading();
 </script></body></html>
